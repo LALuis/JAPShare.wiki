@@ -45,5 +45,9 @@ Instrucciones:
 
 5- Luego click en **Create Branch**
 
+Un resumen para dejarlo mas claro:
+
+![Resumen creando branch](https://services.github.com/on-demand/images/gifs/github-desktop/create-branch-on-desktop.gif)
+
 # Listo!!
 De esta manera, todos los cambios que hagamos en el proyecto, se guardaran en nuestra rama y no en el master.
