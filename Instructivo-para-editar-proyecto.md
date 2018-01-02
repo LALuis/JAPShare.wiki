@@ -25,7 +25,9 @@ La idea es que antes de que nos pongamos a trabajar, creemos una tarea en una de
 # Un ultimo Paso
 
 Ahora solo queda crear una nueva rama "Branch" y luego ya podremos trabajar en nuestra tarea jejeje
+
 Lo explicare de la forma mas o menos facil jejeje
+
 Esto lo hacemos para que cuando hagamos cambios en el proyecto, estos no se guarden directamente en la rama principal
 y después puedan existir conflictos. 
 Entonces, creamos una nueva rama, trabajamos en nuestra idea, y luego de que esta pronta hacemos **pull request** para unir esa rama al master.
